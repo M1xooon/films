@@ -1,0 +1,60 @@
+/* Все стили должны быть только здесь */
+:root {
+  --card-bg: #fff;
+  --muted: #666;
+  --accent: #f0c040;
+  --surface: #f6f6f8;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: var(--surface);
+  color: #222;
+}
+
+.app h1 {
+  margin-bottom: 16px;
+}
+
+.films-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.film-card {
+  background: var(--card-bg);
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  gap: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.film-poster .poster-placeholder {
+  width: 72px;
+  height: 96px;
+  border-radius: 4px;
+  background: linear-gradient(135deg,#ddd,#bbb);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:700;
+  color:#444;
+  font-size:28px;
+}
+
+.film-body { flex:1; }
+.film-title { margin: 0 0 6px 0; font-size: 16px; }
+.film-year { font-weight: normal; font-size: 12px; color: var(--muted); }
+.film-genres { margin: 0 0 8px 0; font-size: 13px; color: var(--muted); }
+.film-desc { margin-top: 8px; font-size: 13px; color: #333; }
+
+/* Star rating */
+.star-rating { display:flex; align-items:center; gap:6px; }
+.star { font-size:20px; user-select: none; }
+.star.filled { color: var(--accent); }
+.star.clickable { cursor:pointer; }
+.rating-value { font-size:12px; color: var(--muted); padding-left:6px; }
